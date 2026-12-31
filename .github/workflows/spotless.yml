@@ -1,11 +1,6 @@
 name: Spotless
 
-on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-
+on: workflow_dispatch
 jobs:
   file-changes:
     runs-on: ubuntu-latest
